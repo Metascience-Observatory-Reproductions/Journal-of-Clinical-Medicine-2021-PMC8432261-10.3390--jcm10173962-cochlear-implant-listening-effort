@@ -1,0 +1,25 @@
+block,index,location,published,rule,generated,diff,claimed
+F1B1,0,"Table 1, row 2, column 5",16.0,floor,16.63799110215883,-6.38e-01,1
+F1B1,1,"Table 1, row 3, column 5",29.0,floor,29.917808062759825,-9.18e-01,1
+F1B1,2,"Table 1, row 4, column 5",48.0,floor,48.391563699417,-3.92e-01,1
+F1B1,3,"Table 1, row 5, column 5",20.0,floor,20.76400903495582,-7.64e-01,1
+F1B1,4,"Table 1, row 6, column 5",34.0,floor,34.45654575312069,-4.57e-01,1
+F1B1,5,"Table 1, row 7, column 5",27.0,floor,27.292987172744976,-2.93e-01,1
+F1B1,6,"Table 1, row 8, column 5",43.0,floor,43.4082736657736,-4.08e-01,1
+F1B1,7,"Table 1, row 9, column 5",16.0,floor,16.93122845937317,-9.31e-01,1
+F1B1,8,"Table 1, row 10, column 5",30.0,floor,30.39068956997968,-3.91e-01,1
+F1B1,9,"Table 1, row 11, column 5",36.0,floor,36.630324253346686,-6.30e-01,1
+F1B1,10,"Table 1, row 12, column 5",43.0,floor,43.207322614570394,-2.07e-01,1
+F1B1,11,"Table 1, row 13, column 5",48.0,floor,48.530542746047416,-5.31e-01,1
+F1B1,12,"Table 1, row 14, column 5",31.0,floor,31.031173598105106,-3.12e-02,1
+F1B1,13,"Table 1, row 15, column 5",12.0,floor,12.100916272348687,-1.01e-01,1
+F1B1,14,"Table 1, row 16, column 5",21.0,floor,21.09237795288172,-9.24e-02,1
+F1B1,15,"Table 1, row 17, column 5",17.0,floor,17.261019200160163,-2.61e-01,1
+F1B1,16,"Table 1, row 18, column 5",58.0,floor,58.20548668802451,-2.05e-01,1
+F1B1,17,"Table 1, row 19, column 5",22.0,floor,22.61277742239727,-6.13e-01,1
+F1B1,18,"Table 1, row 20, column 5",38.0,floor,38.97692140444782,-9.77e-01,1
+F1B1,19,"Table 1, row 21, column 5",27.0,floor,27.690977872940838,-6.91e-01,1
+F1B1,20,"Table 1, row 22, column 5",40.0,floor,40.66332510504865,-6.63e-01,1
+F1B1,21,"Table 1, row 23, column 5",20.0,floor,20.82180916118551,-8.22e-01,1
+F1B1,22,"Table 1, row 24, column 5",13.0,floor,13.172772367934897,-1.73e-01,1
+F1B1,23,"Table 1, row 25, column 5",12.0,floor,12.931488898902042,-9.31e-01,1

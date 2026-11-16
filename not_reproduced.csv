@@ -1,0 +1,8 @@
+table,column,subject,stream_position,draw,a,b,rule,block,published,generated,diff
+table1,Preop. Deafness Duration (Years),S4,104,0.3035207946493537,7.0,3.0,round,B3,6.0,7.910562383948061,-1.91e+00
+table2,Pupil Dilatation (%),S13,103,-0.5445289299905473,14.0,6.0,floor,B4,14.0,10.732826420056718,3.27e+00
+table2,Pupil Dilatation (%),S24,114,0.9609538697405638,14.0,6.0,floor,B4,10.0,19.765723218443384,-9.77e+00
+table1,Preop. Deafness Duration (Years),S13,114,0.9609538697405638,7.0,3.0,floor,B5,3.0,9.882861609221692,-6.88e+00
+table1,Preop. Deafness Duration (Years),S14,115,0.12404980000319289,7.0,3.0,floor,B5,9.0,7.372149400009579,1.63e+00
+table1,Preop. Deafness Duration (Years),S24,125,-0.27246940925018737,7.0,3.0,floor,B5,2.0,6.182591772249438,-4.18e+00
+table2,Volume under TIM Surface,S16,153,-0.7981635845641435,46.0,2.0,floor,B6,44.5,44.40367283087171,9.63e-02

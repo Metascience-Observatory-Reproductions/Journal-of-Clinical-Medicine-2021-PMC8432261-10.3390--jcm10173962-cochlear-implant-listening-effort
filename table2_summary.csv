@@ -1,0 +1,8 @@
+Group,Statistic,WF,ICPI,HF,Electrode Discrimination (%),Pupil Dilatation (%),Volume under TIM Surface
+CI622,Mean,0.8517,0.6125,0.2825,46.83,25.08,44.82
+CI622,Std. Dev.,0.0546,0.0106,0.0062,17.6318,6.2879,1.7121
+CI632,Mean,0.5583,0.0633,0.0542,74.16,13.0833,45.85
+CI632,Std. Dev.,0.0736,0.0306,0.0294,9.466,6.5012,1.4003
+Anova Test,p,1.77−10,1.06−25,3.93−18,0.0001,0.0001,0.1227
+Anova Test,F,123.01,2464.17,693.98,22.39,21.12,2.58
+Anova Test,Degrees of freedom,1,1,1,1,1,1
