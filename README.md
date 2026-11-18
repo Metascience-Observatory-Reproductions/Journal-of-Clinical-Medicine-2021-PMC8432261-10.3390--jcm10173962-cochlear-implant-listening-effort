@@ -12,6 +12,10 @@
 
 Ramos-de-Miguel A., Falcón-González J.C., Ramos-Macias A. "Analysis of Neural Interface When Using Modiolar Electrode Stimulation. Radiological Evaluation, Trans-Impedance Matrix Analysis and Effect on Listening Effort in Cochlear Implantation." *Journal of Clinical Medicine* 2021, 10(17), 3962. [doi:10.3390/jcm10173962](https://doi.org/10.3390/jcm10173962) · [Europe PMC](https://europepmc.org/article/PMC/PMC8432261).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Tables
 
 Both tables list the 24 implanted adults, S1–S24: S1–S12 with a CI622 straight electrode array, S13–S24 with a CI632 slim perimodiolar array.
@@ -184,7 +188,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "This research received no external funding."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
