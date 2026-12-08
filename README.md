@@ -1,5 +1,7 @@
 # Reproducing data in "Analysis of Neural Interface When Using Modiolar Electrode Stimulation. Radiological Evaluation, Trans-Impedance Matrix Analysis and Effect on Listening Effort in Cochlear Implantation" with a random number generator
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Metascience-Observatory-Reproductions/Journal-of-Clinical-Medicine-2021-PMC8432261-10.3390--jcm10173962-cochlear-implant-listening-effort/blob/main/walkthrough.ipynb) Step through the generation in Google Colab (`walkthrough.ipynb`).
+
 **Summary**
 
 - 89 cells of Tables 1 and 2 are reproduced exactly: the whole "Prosthesis Use(Month)" column of Table 1 (24 patients) and large parts of "Preop. Deafness Duration (Years)" (Table 1), "Pupil Dilatation (%)" and "Volume under TIM Surface" (Table 2).
@@ -176,6 +178,7 @@ cover the rest of the reproduction.
 | `screen/` | the `rngdetect screen` inputs and results for the other columns |
 | `requirements.txt` | `numpy`, `scipy` |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, and the `compare.csv` they write |
+| `walkthrough.ipynb` | Colab notebook: steps through the Finding program, then runs `replay.py` and shows `compare.csv` |
 
 ## Run
 
